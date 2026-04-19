@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шахтёрская компания</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV */
+nav {
+    background: #111827;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #38bdf8;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #020617, #1e293b);
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.btn {
+    background: #f59e0b;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    width: 280px;
+    border-radius: 15px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #020617;
+}
+
+/* CONTACT */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⛏️ Шахтёрская компания "Глубина"</h1>
+    <p>Добыча ресурсов будущего</p>
+</header>
+
+<nav>
+    <a href="#">Главная</a>
+    <a href="#">О нас</a>
+    <a href="#">Услуги</a>
+    <a href="#">Контакты</a>
+</nav>
+
+<section class="hero">
+    <h1>Профессиональная добыча полезных ископаемых</h1>
+    <p>Современные технологии и безопасность</p>
+    <a href="#" class="btn">Связаться</a>
+</section>
+
+<section class="about">
+    <h2>О компании</h2>
+    <p>Мы работаем более 20 лет в сфере добычи полезных ископаемых, обеспечивая качество и безопасность.</p>
+</section>
+
+<section class="services">
+    <div class="card">
+        <h3>⛏️ Добыча угля</h3>
+        <p>Эффективные технологии добычи</p>
+    </div>
+
+    <div class="card">
+        <h3>⚙️ Оборудование</h3>
+        <p>Современные шахтёрские машины</p>
+    </div>
+
+    <div class="card">
+        <h3>🦺 Безопасность</h3>
+        <p>Строгий контроль и защита работников</p>
+    </div>
+
+    <div class="card">
+        <h3>🚛 Логистика</h3>
+        <p>Доставка ресурсов по всей стране</p>
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>20+</h2>
+        <p>лет опыта</p>
+    </div>
+    <div>
+        <h2>500+</h2>
+        <p>сотрудников</p>
+    </div>
+    <div>
+        <h2>1000+</h2>
+        <p>проектов</p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Связаться с нами</h2>
+    <input type="text" placeholder="Ваше имя"><br>
+    <input type="email" placeholder="Email"><br>
+    <textarea placeholder="Сообщение"></textarea><br>
+    <button class="btn">Отправить</button>
+</section>
+
+<footer>
+    <p>© 2026 Шахтёрская компания</p>
+</footer>
+
+</body>
+</html>
